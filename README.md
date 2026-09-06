@@ -1,9 +1,3 @@
-# 🦈 Pull Shark Badge Guide ✨
-
-Welcome to the **Pull Shark** Badge Guide!  
-
-This repo demonstrates how to earn the **Pull Shark** achievement badge on GitHub by successfully merging Pull Requests.
-
 
 ![giphy (2)](https://github.com/user-attachments/assets/ae69ddea-c1d8-41d8-b6ef-4e6aafe8f0df)
 
