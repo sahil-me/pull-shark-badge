@@ -78,7 +78,7 @@ The **Pull Shark badge** is awarded when you **open and merge Pull Requests** on
     - Click **Merge pull request** → Confirm merge
 
 ✅ Badge progress achieved!
-
+- [Root Hunter](https://github.com)
 ---
 
 ### 2️⃣ Contributor Method (Collaboration)
